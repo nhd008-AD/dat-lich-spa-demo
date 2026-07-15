@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sen Spa & Nails - Đặt lịch làm đẹp, spa thư giãn và nail art chuyên nghiệp tại TP.HCM. Đặt lịch online nhanh chóng, tiện lợi.">
+  <title>Sen Spa & Nails | Đặt lịch Spa & Nail Online</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== HEADER STICKY ========== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#hero" class="header__logo">
+        <span class="header__logo-icon">🌸</span>
+        <span class="header__logo-text">Sen Spa & Nails</span>
+      </a>
+
+      <button class="header__menu-btn" id="menuBtn" aria-label="Mở menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__nav" id="mainNav">
+        <a href="#hero" class="header__nav-link">Trang chủ</a>
+        <a href="#services" class="header__nav-link">Dịch vụ</a>
+        <a href="#testimonials" class="header__nav-link">Đánh giá</a>
+        <a href="#contact" class="header__nav-link">Liên hệ</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" aria-label="Mở giỏ hàng">
+        <svg class="cart-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-btn__badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO / BANNER ========== -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__tagline">Chăm sóc bản thân — Tỏa sáng mỗi ngày</p>
+        <h1 class="hero__title">Sen Spa & Nails</h1>
+        <p class="hero__subtitle">Không gian thư giãn tinh tế, dịch vụ spa & nail chuyên nghiệp dành riêng cho bạn.</p>
+        <a href="#services" class="btn btn--primary hero__cta">Xem dịch vụ</a>
+      </div>
+    </section>
+
+    <!-- ========== DANH SÁCH DỊCH VỤ ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Dịch vụ của chúng tôi</h2>
+          <p class="section__desc">Chọn dịch vụ yêu thích và thêm vào giỏ hàng để đặt lịch ngay.</p>
+        </div>
+        <div class="services__grid" id="servicesGrid">
+          <!-- Dịch vụ được render bằng JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ĐÁNH GIÁ KHÁCH HÀNG ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Khách hàng nói gì?</h2>
+          <p class="section__desc">Hàng nghìn khách hàng đã tin tưởng và yêu thích Sen Spa & Nails.</p>
+        </div>
+        <div class="testimonials__grid">
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 sao">★★★★★</div>
+            <p class="testimonial-card__text">"Không gian rất đẹp và thơm, nhân viên nhẹ nhàng. Nail art của mình được làm cực kỳ tỉ mỉ, màu sắc bền lâu!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Minh Anh" loading="lazy" class="testimonial-card__avatar">
+              <div>
+                <p class="testimonial-card__name">Minh Anh</p>
+                <p class="testimonial-card__role">Khách quen</p>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 sao">★★★★★</div>
+            <p class="testimonial-card__text">"Massage body ở đây thật sự thư giãn. Giá hợp lý, đặt lịch online rất tiện. Chắc chắn sẽ quay lại!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Thu Hà" loading="lazy" class="testimonial-card__avatar">
+              <div>
+                <p class="testimonial-card__name">Thu Hà</p>
+                <p class="testimonial-card__role">Khách mới</p>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 sao">★★★★★</div>
+            <p class="testimonial-card__text">"Chăm sóc da mặt chuyên sâu ở Sen Spa giúp da mình sáng hơn rõ rệt. Team tư vấn rất nhiệt tình và chuyên nghiệp."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Quốc Bảo" loading="lazy" class="testimonial-card__avatar">
+              <div>
+                <p class="testimonial-card__name">Quốc Bảo</p>
+                <p class="testimonial-card__role">Khách VIP</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <h3 class="footer__title">Sen Spa & Nails</h3>
+        <p class="footer__text">123 Đường Hoa Sen, Quận 1, TP.HCM</p>
+        <p class="footer__text">📞 0901 234 567</p>
+        <p class="footer__text">✉️ hello@senspa.vn</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Giờ mở cửa</h3>
+        <p class="footer__text">Thứ 2 – Thứ 6: 9:00 – 20:00</p>
+        <p class="footer__text">Thứ 7 – Chủ nhật: 9:00 – 21:00</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Kết nối với chúng tôi</h3>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Zalo">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-6h2v6zm0-8h-2V7h2v2zm5 8h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Sen Spa & Nails. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== OVERLAY (dùng chung cho modal) ========== -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <!-- ========== PANEL GIỎ HÀNG ========== -->
+  <aside class="cart-panel" id="cartPanel" aria-label="Giỏ hàng" hidden>
+    <div class="cart-panel__header">
+      <h2 class="cart-panel__title">Giỏ hàng</h2>
+      <button class="cart-panel__close" id="cartClose" aria-label="Đóng giỏ hàng">&times;</button>
+    </div>
+    <div class="cart-panel__body" id="cartBody">
+      <!-- Nội dung giỏ hàng render bằng JS -->
+    </div>
+    <div class="cart-panel__footer" id="cartFooter">
+      <div class="cart-panel__total">
+        <span>Tổng cộng:</span>
+        <strong id="cartTotal">0đ</strong>
+      </div>
+      <button class="btn btn--primary btn--full" id="checkoutBtn">Tiến hành đặt lịch</button>
+    </div>
+  </aside>
+
+  <!-- ========== MODAL ĐẶT LỊCH NHIỀU BƯỚC ========== -->
+  <div class="booking-modal" id="bookingModal" role="dialog" aria-labelledby="bookingTitle" hidden>
+    <div class="booking-modal__inner">
+      <button class="booking-modal__close" id="bookingClose" aria-label="Đóng">&times;</button>
+
+      <!-- Màn hình thành công (ẩn mặc định) -->
+      <div class="booking-success" id="bookingSuccess" hidden>
+        <div class="booking-success__icon">✅</div>
+        <h2 class="booking-success__title">Đặt lịch thành công!</h2>
+        <p class="booking-success__text">Chúng tôi sẽ liên hệ xác nhận trong 15 phút.</p>
+        <button class="btn btn--primary" id="newBookingBtn">Đặt lịch mới</button>
+      </div>
+
+      <!-- Form đặt lịch -->
+      <div class="booking-form" id="bookingForm">
+        <h2 class="booking-modal__title" id="bookingTitle">Đặt lịch</h2>
+
+        <!-- Thanh tiến trình 4 bước -->
+        <div class="progress" aria-label="Tiến trình đặt lịch">
+          <div class="progress__bar">
+            <div class="progress__fill" id="progressFill"></div>
+          </div>
+          <div class="progress__steps">
+            <span class="progress__step active" data-step="1">1. Dịch vụ</span>
+            <span class="progress__step" data-step="2">2. Ngày giờ</span>
+            <span class="progress__step" data-step="3">3. Liên hệ</span>
+            <span class="progress__step" data-step="4">4. Xác nhận</span>
+          </div>
+        </div>
+
+        <!-- Bước 1: Xác nhận dịch vụ -->
+        <div class="booking-step active" id="step1" data-step="1">
+          <h3 class="booking-step__title">Xác nhận dịch vụ đã chọn</h3>
+          <div class="booking-step__content" id="step1Content"></div>
+          <p class="form-error" id="step1Error" hidden>Vui lòng thêm ít nhất một dịch vụ vào giỏ hàng.</p>
+        </div>
+
+        <!-- Bước 2: Chọn ngày giờ -->
+        <div class="booking-step" id="step2" data-step="2">
+          <h3 class="booking-step__title">Chọn ngày & giờ mong muốn</h3>
+          <div class="form-group">
+            <label for="bookingDate">Ngày hẹn <span class="required">*</span></label>
+            <input type="date" id="bookingDate" class="form-input" required>
+            <p class="form-error" id="dateError" hidden></p>
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Giờ hẹn <span class="required">*</span></label>
+            <input type="time" id="bookingTime" class="form-input" required>
+            <p class="form-error" id="timeError" hidden></p>
+          </div>
+        </div>
+
+        <!-- Bước 3: Thông tin liên hệ -->
+        <div class="booking-step" id="step3" data-step="3">
+          <h3 class="booking-step__title">Thông tin liên hệ</h3>
+          <div class="form-group">
+            <label for="customerName">Họ và tên <span class="required">*</span></label>
+            <input type="text" id="customerName" class="form-input" placeholder="Nguyễn Thị Lan" required>
+            <p class="form-error" id="nameError" hidden></p>
+          </div>
+          <div class="form-group">
+            <label for="customerPhone">Số điện thoại <span class="required">*</span></label>
+            <input type="tel" id="customerPhone" class="form-input" placeholder="0901234567" maxlength="10" required>
+            <p class="form-error" id="phoneError" hidden></p>
+          </div>
+          <div class="form-group">
+            <label for="customerNote">Ghi chú thêm</label>
+            <textarea id="customerNote" class="form-input form-textarea" placeholder="Yêu cầu đặc biệt (không bắt buộc)" rows="3"></textarea>
+          </div>
+        </div>
+
+        <!-- Bước 4: Tóm tắt đơn hàng -->
+        <div class="booking-step" id="step4" data-step="4">
+          <h3 class="booking-step__title">Tóm tắt đơn hàng</h3>
+          <div class="order-summary" id="orderSummary"></div>
+        </div>
+
+        <!-- Nút điều hướng -->
+        <div class="booking-nav">
+          <button class="btn btn--outline" id="prevBtn" hidden>Quay lại</button>
+          <button class="btn btn--primary" id="nextBtn">Tiếp theo</button>
+          <button class="btn btn--primary" id="confirmBtn" hidden>Xác nhận đặt lịch</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
